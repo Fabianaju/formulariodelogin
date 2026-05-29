@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Partículas de fundo -->
+  <canvas id="canvas"></canvas>
+
+  <!-- Luz flutuante -->
+  <div class="glow-orb" id="orb"></div>
+
+  <main class="scene">
+
+    <div class="card" id="card">
+
+      <!-- Borda animada -->
+      <div class="card-border"></div>
+
+      <div class="card-inner">
+
+        <header class="card-header">
+          <div class="logo">
+            <span class="logo-icon">⬡</span>
+          </div>
+          <h1 class="title">Entrar</h1>
+          <p class="subtitle">Bem-vindo de volta</p>
+        </header>
+
+        <div class="form-body">
+
+          <div class="field" id="field-email">
+            <label class="label" for="email">E-mail</label>
+            <div class="input-wrap">
+              <input
+                class="input"
+                id="email"
+                type="email"
+                placeholder="seu@email.com"
+                autocomplete="off"
+              />
+              <div class="input-line"></div>
+              <div class="input-cursor"></div>
+            </div>
+            <span class="field-error" id="err-email"></span>
+          </div>
+
+          <div class="field" id="field-pass">
+            <label class="label" for="password">Senha</label>
+            <div class="input-wrap">
+              <input
+                class="input"
+                id="password"
+                type="password"
+                placeholder="••••••••"
+                autocomplete="off"
+              />
+              <button class="toggle-pass" id="togglePass" type="button" aria-label="Mostrar senha">
+                <svg id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+              <div class="input-line"></div>
+            </div>
+            <span class="field-error" id="err-pass"></span>
+          </div>
+
+          <div class="row-opts">
+            <label class="check-label">
+              <input type="checkbox" id="remember" />
+              <span class="check-box"></span>
+              Lembrar-me
+            </label>
+            <a href="#" class="link">Esqueceu a senha?</a>
+          </div>
+
+          <button class="btn-login" id="btnLogin" type="button">
+            <span class="btn-text">Acessar</span>
+            <span class="btn-loader" id="btnLoader"></span>
+            <span class="btn-ok" id="btnOk">✓</span>
+            <div class="btn-sheen"></div>
+          </button>
+
+        </div>
+
+        <footer class="card-footer">
+          <span>Não tem conta?</span>
+          <a href="#" class="link">Criar conta</a>
+        </footer>
+
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+      <span class="toast-icon">✓</span>
+      <span class="toast-msg">Login realizado!</span>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
